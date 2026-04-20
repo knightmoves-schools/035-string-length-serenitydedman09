@@ -4,5 +4,5 @@ let quoteLength = quote.length;
 let twentySecondLetter = quote[21];
 let output = quoteLength.toString();
 
-output = "[" + twentySecondLetter + "]";
+output = output + "[" + twentySecondLetter + "]";
 document.getElementById("result").innerHTML = output;
